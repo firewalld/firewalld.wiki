@@ -11,7 +11,6 @@
                             newctl
                             tui
                                         interact
-                                        dbact
                                         ruletrans
 
 (T) .. Technology preview (not active by default)  
