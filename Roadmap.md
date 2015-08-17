@@ -27,6 +27,10 @@ ipset is a major feature to simplify the use of for example ip adress lists dram
 
 nftables is currently in development and will replace the existing {ip,ip6,arp,eb}tables framework at some point. nftables is providing a new packet filtering framework with new userspace utilities. There is also a compatibility layer for the existing {ip,ip6,arp,eb}tables utils, but it is not possible to be 100% compatible in all use cases to the old tools. nftables will be a bigger change for the users, because the tools and the syntax is new. firewalld could provide a smooth transition for the user to nftables.
 
+The rich rule interface might be extended in the way that it is providing a similar interface as nftables with a very similar syntax. But this is not sorted out yet and might change over time still.
+
+An other idea that came up was to make firewalld in version 2 the D-Bus interface for nftables with complete feature support.
+
 ## Security environments for zones (secenv)
 
 To use or block local/private networks in zones (see [RHBZ#1115547](https://bugzilla.redhat.com/show_bug.cgi?id=1115547) for an example)
