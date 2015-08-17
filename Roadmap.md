@@ -8,6 +8,7 @@
                 openshift   ---------->
                             newctl
                             tui
+                            trace
                                         interact
                                         ruletrans
 
@@ -71,6 +72,10 @@ Needed for real dmz zone. The traffic that is allowed to pass from one zone to a
 ## Transactions for direct rule sets. (ruletrans)
 
 Allow the addition, query and removal of several direct rules bound together in a single transaction. This simplifies the management of more complex rulesets of services for example.
+
+## Statistics and tracing mode (trace)
+
+Provide statistics on zone/rule use and a way to trace packet flow in the firewall. An example is: Why are packets dropped and where.
 
 # Medium Priority Items
 
