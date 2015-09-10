@@ -81,8 +81,7 @@ Provide statistics on zone/rule use and a way to trace packet flow in the firewa
 
 ## D-Bus activation and saving state (dbact) ([RHBZ#876683](https://bugzilla.redhat.com/show_bug.cgi?id=876683))
 
-Results of the D-Bus activation tests with firewalld: The mechanisms is working, but firewalld will not suspend as long as a consumer of the D-Bus interface of firewalld is active. To be more pecise: As long as there is a signal receiver for the firewalld D-Bus interface, firewalld will not suspend. This is the case for Network Manager, firewall-applet and also firewall-config. The will most likely also be the case with configuration using a Cockpit plugin.
-Result: This feature is of limited use is most environments. 
+Results of the D-Bus activation tests with firewalld: The mechanisms is working, but firewalld will not suspend as long as a consumer of the D-Bus interface of firewalld is active. To be more pecise: As long as there is a signal receiver for the firewalld D-Bus interface, firewalld will not suspend. This is the case for Network Manager, firewall-applet and also firewall-config.
 
 ## Learning mode
 
