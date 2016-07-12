@@ -33,7 +33,7 @@ The output of the firewall-cmd command should look like this:
 
 ### Install and enable iptables, ip6tables, ebtables and ipset services
 
-If firewalld is enabled and you want to enable the iptables, ip6tables, ebtables and ipset services:
+If firewalld is enabled and you want to enable the iptables, ip6tables, ebtables and ipset services instead:
 
     dnf install iptables-services ebtables ipset-service
     systemctl mask --now firewalld.service
